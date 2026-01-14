@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "titulo": "1984",
+    "num_paginas": 328,
+    "isbn": "9780451524935",
+    "editora": "Companhia das Letras"
+  },
+  {
+    "id": 2,
+    "titulo": "O Sol é para Todos",
+    "num_paginas": 281,
+    "isbn": "9780061120084",
+    "editora": "HarperCollins"
+  },
+  {
+    "id": 3,
+    "titulo": "O Apanhador no Campo de Centeio",
+    "num_paginas": 214,
+    "isbn": "9780140237504",
+    "editora": "Editora Rocco"
+  }
+]
